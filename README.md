@@ -1,2 +1,0 @@
-# GAMECODE
-Tsing
